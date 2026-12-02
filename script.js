@@ -1,7 +1,7 @@
 "use strict";
 
 // ===== Reglas tomadas del código Python original =====
-const PALABRA = "pHYTON";      // Distingue mayúsculas y minúsculas, igual que Python
+const PALABRA = "pYTHON";      // Distingue mayúsculas y minúsculas, igual que Python
 const MAX_INTENTOS = 7;
 const TIEMPO_TOTAL = 180;      // 3 minutos (requisito añadido, no existe en Python)
 const ALFABETO = "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ";
